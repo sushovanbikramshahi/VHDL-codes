@@ -1,0 +1,63 @@
+$date
+  Thu Jan 29 13:09:43 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module tb_comparator_1bit $end
+$var reg 1 ! a_tb $end
+$var reg 1 " b_tb $end
+$var reg 1 # a_gt_b_tb $end
+$var reg 1 $ a_eq_b_tb $end
+$var reg 1 % a_lt_b_tb $end
+$scope module uut $end
+$var reg 1 & a $end
+$var reg 1 ' b $end
+$var reg 1 ( a_gt_b $end
+$var reg 1 ) a_eq_b $end
+$var reg 1 * a_lt_b $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+0!
+0"
+0#
+1$
+0%
+0&
+0'
+0(
+1)
+0*
+#10000000
+1"
+0$
+1%
+1'
+0)
+1*
+#20000000
+1!
+0"
+1#
+0%
+1&
+0'
+1(
+0*
+#30000000
+1"
+0#
+1$
+1'
+0(
+1)
+#40000000

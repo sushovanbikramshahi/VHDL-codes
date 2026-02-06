@@ -1,0 +1,140 @@
+$date
+  Tue Feb 03 05:28:43 2026
+$end
+$version
+  GHDL v0
+$end
+$timescale
+  1 fs
+$end
+$scope module standard $end
+$upscope $end
+$scope module std_logic_1164 $end
+$upscope $end
+$scope module numeric_std $end
+$upscope $end
+$scope module tb_comp3bit $end
+$var reg 3 ! a[2:0] $end
+$var reg 3 " b[2:0] $end
+$var reg 1 # eq $end
+$var reg 1 $ gt $end
+$var reg 1 % lt $end
+$scope module uut $end
+$var reg 3 & a[2:0] $end
+$var reg 3 ' b[2:0] $end
+$var reg 1 ( eq $end
+$var reg 1 ) gt $end
+$var reg 1 * lt $end
+$var reg 3 + eq_bits[2:0] $end
+$var reg 3 , gt_bits[2:0] $end
+$var reg 3 - lt_bits[2:0] $end
+$scope module c0 $end
+$var reg 1 . a $end
+$var reg 1 / b $end
+$var reg 1 0 eq $end
+$var reg 1 1 gt $end
+$var reg 1 2 lt $end
+$upscope $end
+$scope module c1 $end
+$var reg 1 3 a $end
+$var reg 1 4 b $end
+$var reg 1 5 eq $end
+$var reg 1 6 gt $end
+$var reg 1 7 lt $end
+$upscope $end
+$scope module c2 $end
+$var reg 1 8 a $end
+$var reg 1 9 b $end
+$var reg 1 : eq $end
+$var reg 1 ; gt $end
+$var reg 1 < lt $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+b101 !
+b101 "
+1#
+0$
+0%
+b101 &
+b101 '
+1(
+0)
+0*
+b111 +
+b000 ,
+b000 -
+1.
+1/
+10
+01
+02
+03
+04
+15
+06
+07
+18
+19
+1:
+0;
+0<
+#10000000
+b110 !
+0#
+1$
+b110 &
+0(
+1)
+b100 +
+b010 ,
+b001 -
+0.
+00
+12
+13
+05
+16
+#20000000
+b011 !
+b100 "
+0$
+1%
+b011 &
+b100 '
+0)
+1*
+b000 +
+b011 ,
+b100 -
+1.
+0/
+11
+02
+08
+0:
+1<
+#30000000
+b000 !
+b000 "
+1#
+0%
+b000 &
+b000 '
+1(
+0*
+b111 +
+b000 ,
+b000 -
+0.
+10
+01
+03
+15
+06
+09
+1:
+0<
+#40000000

@@ -1,0 +1,7 @@
+v 4
+file . "tb_bin_to_bcd.vhd" "dee85964259f029c11400dbb56d95ca911c0e522" "20260203000435.615":
+  entity tb_bin_to_bcd at 1( 0) + 0 on 13;
+  architecture sim of tb_bin_to_bcd at 7( 94) + 0 on 14;
+file . "bin_to_bcd.vhd" "a452f59aae30705bdd8128d507dca9be9bde807b" "20260203000435.598":
+  entity bin_to_bcd at 1( 0) + 0 on 11;
+  architecture easy of bin_to_bcd at 14( 397) + 0 on 12;

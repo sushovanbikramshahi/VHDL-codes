@@ -1,0 +1,7 @@
+v 4
+file . "tb_comparator_1bit.vhd" "30637e74b41159c1d80a1bda98a97bcb5308831e" "20260129072443.539":
+  entity tb_comparator_1bit at 1( 0) + 0 on 13;
+  architecture behavioral of tb_comparator_1bit at 7( 104) + 0 on 14;
+file . "comparator_1bit.vhd" "30e920d55c4d3b9e25ef1144d9303b3f9fa3b554" "20260129072443.481":
+  entity comparator_1bit at 1( 0) + 0 on 11;
+  architecture behavioral of comparator_1bit at 14( 375) + 0 on 12;

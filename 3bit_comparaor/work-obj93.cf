@@ -1,0 +1,10 @@
+v 4
+file . "tb_comp3bit.vhd" "b0317101aa5dfb6a68d9cbb677644147d2039858" "20260202234343.799":
+  entity tb_comp3bit at 1( 0) + 0 on 15;
+  architecture sim of tb_comp3bit at 7( 90) + 0 on 16;
+file . "comp1bit.vhd" "266d31ef11f99c95a6dbc44569c7b02acc751fa5" "20260202234343.755":
+  entity comp1bit at 1( 0) + 0 on 11;
+  architecture behavioral of comp1bit at 14( 246) + 0 on 12;
+file . "comp3bit.vhd" "ef6245eca94f42030b1eee8540d15646c8a15b9c" "20260202234343.787":
+  entity comp3bit at 1( 0) + 0 on 13;
+  architecture structural of comp3bit at 15( 311) + 0 on 14;

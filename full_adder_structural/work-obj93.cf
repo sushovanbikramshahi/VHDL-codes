@@ -1,0 +1,10 @@
+v 4
+file . "tb_full_adder.vhd" "f123af738542d6e7c494668fa5b219f9079eb902" "20260202232754.682":
+  entity tb_full_adder at 1( 0) + 0 on 15;
+  architecture sim of tb_full_adder at 7( 94) + 0 on 16;
+file . "half_adder.vhd" "9bfe9a625cd02a5ab62934969d160b5db7d9c470" "20260202232754.628":
+  entity half_adder at 1( 0) + 0 on 11;
+  architecture behavioral of half_adder at 13( 225) + 0 on 12;
+file . "full_adder.vhd" "3c99b3ab411ebe2f6b3dd778e55763a0d7dc2d81" "20260202232754.659":
+  entity full_adder at 1( 0) + 0 on 13;
+  architecture structural of full_adder at 14( 262) + 0 on 14;
