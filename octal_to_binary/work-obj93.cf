@@ -1,0 +1,7 @@
+v 4
+file . "tb_octal_to_binary_encoder.vhd" "56042b69346644e83c9f21def935418b1a2392f2" "20260129064814.848":
+  entity tb_octal_to_binary_encoder at 1( 0) + 0 on 13;
+  architecture behavioral of tb_octal_to_binary_encoder at 7( 120) + 0 on 14;
+file . "octal_to_binary_encoder.vhd" "4aee1b1cc0c3c352bddbfa3d71438ed8e4345059" "20260129064508.669":
+  entity octal_to_binary_encoder at 1( 0) + 0 on 11;
+  architecture behavioral of octal_to_binary_encoder at 11( 270) + 0 on 12;

@@ -1,0 +1,7 @@
+v 4
+file . "tb_seq_detector_1011.vhd" "69dee1f7ebfcb22d6e1977118095130102f4319a" "20260203002230.082":
+  entity tb_seq_detector_1011 at 1( 0) + 0 on 13;
+  architecture sim of tb_seq_detector_1011 at 7( 108) + 0 on 14;
+file . "seq_detector_1011.vhd" "8c9754e3f782a5ce30eed047e3fa0a182c1addbb" "20260203002230.038":
+  entity seq_detector_1011 at 1( 0) + 0 on 11;
+  architecture easy of seq_detector_1011 at 13( 306) + 0 on 12;

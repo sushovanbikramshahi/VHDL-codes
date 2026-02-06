@@ -1,0 +1,7 @@
+v 4
+file . "tb_half_adder.vhd" "339bb7465dff4cd73bfd83caf669140a57a74895" "20260129071916.417":
+  entity tb_half_adder at 1( 0) + 0 on 13;
+  architecture behavioral of tb_half_adder at 7( 94) + 0 on 14;
+file . "half_adder.vhd" "26d4c44b5c4a799ae5aed76a09ed7ed6955bf2a0" "20260129071916.368":
+  entity half_adder at 1( 0) + 0 on 11;
+  architecture behavioral of half_adder at 13( 309) + 0 on 12;

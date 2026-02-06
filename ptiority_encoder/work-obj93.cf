@@ -1,0 +1,7 @@
+v 4
+file . "tb_priority_encoder.vhd" "f87f80c11846c1356873557735c83ce84df9696b" "20260202235459.589":
+  entity tb_priority_encoder at 1( 0) + 0 on 13;
+  architecture sim of tb_priority_encoder at 7( 106) + 0 on 14;
+file . "priority_encoder.vhd" "50a87db76893d28afeab51cec67695eed3890dc7" "20260202235459.566":
+  entity priority_encoder at 1( 0) + 0 on 11;
+  architecture easy of priority_encoder at 12( 335) + 0 on 12;

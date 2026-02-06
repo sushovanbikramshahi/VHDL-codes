@@ -1,0 +1,10 @@
+v 4
+file . "tb_ripple_carry_adder_4bit.vhd" "d02e447c51d405d5b86f4802d394b6ce9aba2073" "20260129082306.948":
+  entity tb_ripple_carry_adder_4bit at 1( 0) + 0 on 15;
+  architecture behavioral of tb_ripple_carry_adder_4bit at 7( 120) + 0 on 16;
+file . "full_adder.vhd" "051cd3454041af3f16385cef30509edb319fbcc0" "20260129082306.843":
+  entity full_adder at 1( 0) + 0 on 11;
+  architecture behavioral of full_adder at 14( 267) + 0 on 12;
+file . "ripple_carry_adder_4bit.vhd" "0e9cea84fe58d6499988e43bb6dee8a922281dd2" "20260129082306.900":
+  entity ripple_carry_adder_4bit at 1( 0) + 0 on 13;
+  architecture structural of ripple_carry_adder_4bit at 14( 345) + 0 on 14;
